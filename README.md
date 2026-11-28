@@ -1,0 +1,4 @@
+# RBI Policy Impact Monitor
+Interactive companion to The RBI Ripple Effect (2020–2025). Six selected banks, 37 policy announcements, three event windows. Run `pip install -r requirements.txt` then `streamlit run app.py` locally, or deploy app.py on Streamlit Community Cloud.
+
+The dashboard uses derived event returns and precomputed inference. The statistical lab intentionally ignores bank, year and decision filters to preserve the full-sample tests. See abstract.md and the in-app methodology for limitations. Raw Yahoo Finance prices are excluded from the public deployment package pending redistribution permission; check applicable terms for derived data too. For reproduction, place your original RBI_Raw_Stock_Prices.csv beside analyze.py as prices.csv and run `python analyze.py`. No independent exchange-price verification has been performed; the benchmark is a price index rather than total-return index. Source links for policy events are in events.csv.
