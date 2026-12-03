@@ -1,4 +1,44 @@
-# RBI Policy Impact Monitor
-Interactive companion to The RBI Ripple Effect (2020–2025). Six selected banks, 37 policy announcements, three event windows. Run `pip install -r requirements.txt` then `streamlit run app.py` locally, or deploy app.py on Streamlit Community Cloud.
+# The RBI Ripple Effect
 
-The dashboard uses derived event returns and precomputed inference. The statistical lab intentionally ignores bank, year and decision filters to preserve the full-sample tests. See abstract.md and the in-app methodology for limitations. Raw Yahoo Finance prices are excluded from the public deployment package pending redistribution permission; check applicable terms for derived data too. For reproduction, place your original RBI_Raw_Stock_Prices.csv beside analyze.py as prices.csv and run `python analyze.py`. No independent exchange-price verification has been performed; the benchmark is a price index rather than total-return index. Source links for policy events are in events.csv.
+**An undergraduate financial economics and applied statistics project | 2020–2025**
+
+[Launch the interactive dashboard](https://rbi-ripple-effect-hh6rudp2cyuhiqzfpjla9p.streamlit.app/)
+
+## Research question
+Do selected Indian banking stocks exhibit benchmark-adjusted returns around RBI policy announcements, and do public and private banks react differently?
+
+## Data and methodology
+- Sample: 37 policy decisions and six selected banks (SBI, PNB, Bank of Baroda, HDFC Bank, ICICI Bank and Axis Bank).
+- Primary window: one trading day before through one trading day after each announcement; sensitivity windows of one and seven trading days.
+- Market-adjusted returns: sum of daily adjusted stock returns minus Nifty 50 price-index returns, in percentage points.
+- Event-level one-sample t tests, paired ownership differences, Pearson correlation and nominal 95% confidence intervals.
+
+## Key findings
+| Measure | Result |
+|---|---:|
+| Mean adjusted return | 0.219 pp |
+| 95% confidence interval | -0.260 to 0.698 pp |
+| Mean return p-value | 0.360 |
+| Public-private difference p-value | 0.819 |
+| Repo change correlation | 0.177 |
+| Correlation p-value | 0.296 |
+
+No primary hypothesis was rejected at 5%. This is not proof of no effect.
+
+## Run the dashboard
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+The statistical lab presents full-sample inference independently of exploratory filters.
+
+## Reproduce the analysis
+Place the original Yahoo Finance adjusted closing price input beside `analyze.py` as `prices.csv`, then run `python analyze.py`. Raw prices are excluded from the public package; check redistribution terms for derived data too. The supplied input is needed for exact reproduction.
+
+## Limitations and research status
+Working undergraduate study, not peer-reviewed. Independent exchange-price validation remains outstanding. Dividend-adjusted bank prices are compared against a price-only benchmark. Policy surprises, concurrent news and event dependence may affect inference. Selected banks and dates do not establish sector-wide or causal conclusions. AI-assisted coding and analysis; author review required.
+
+## Selected references
+- Prabu, A. E., Bhattacharyya, I., & Ray, P. (2016). Is the stock market impervious to monetary policy announcements: Evidence from emerging India. International Review of Economics & Finance, 46, 166–179. doi:10.1016/j.iref.2016.09.007.
+- Prabu, A. E., Bhattacharyya, I., & Ray, P. (2020). Impact of monetary policy on the Indian stock market: Does the devil lie in the detail? Indian Economic Review, 55, 27–50. doi:10.1007/s41775-020-00078-2.
+- Reserve Bank of India (2024). RBI Bulletin, monetary policy surprise analysis. https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22929
