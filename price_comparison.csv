@@ -1,0 +1,37 @@
+Date,SYMBOL,CLOSE,Source_URL,bank,adjusted,NSE_return_pct,Yahoo_return_pct,difference_pp
+2020-02-06,AXISBANK,736.95,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,Axis Bank,733.3201904296875,1.7816449140252821,1.7816484608923489,3.546867066717141e-06
+2021-02-05,AXISBANK,719.6,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,Axis Bank,716.0556640625,-3.266568087108479,-3.266574192158378,-6.1050498989523305e-06
+2022-02-10,AXISBANK,809.8,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,Axis Bank,805.8114013671875,0.7401878459911693,0.7401905579596857,2.711968516422303e-06
+2023-02-08,AXISBANK,871.75,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,Axis Bank,868.7767333984375,-0.8360823569559805,-0.8360707725096117,1.1584446368839707e-05
+2024-02-08,AXISBANK,1035.9,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,Axis Bank,1033.4202880859375,-3.105415770274045,-3.105422930232138,-7.159958093083674e-06
+2025-02-07,AXISBANK,1024.1,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,Axis Bank,1022.43701171875,0.3331047320466185,0.33310387707996547,-8.54966653029976e-07
+2020-02-06,BANKBARODA,91.65,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,Bank of Baroda,78.7035903930664,3.970504821327281,3.97051488290483,1.0061577548903244e-05
+2021-02-05,BANKBARODA,82.5,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,Bank of Baroda,70.84610748291016,0.5484460694698434,0.5484396755879084,-6.393881935018442e-06
+2022-02-10,BANKBARODA,114.7,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,Bank of Baroda,98.49755859375,-0.13060513713538668,-0.1305933231707468,1.1813964639895147e-05
+2023-02-08,BANKBARODA,168.0,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,Bank of Baroda,148.61248779296875,-0.3263126668644367,-0.32632120379632035,-8.53693188362925e-06
+2024-02-08,BANKBARODA,253.1,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,Bank of Baroda,230.5660858154297,3.453913754342941,3.453925680180525,1.19258375841369e-05
+2025-02-07,BANKBARODA,216.32,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,Bank of Baroda,202.56170654296875,-1.5429429702790154,-1.5429512541679902,-8.283888974780496e-06
+2020-02-06,HDFCBANK,1239.8,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,HDFC Bank,577.60107421875,-0.38966777809024133,-0.3896453572542091,2.24208360322109e-05
+2021-02-05,HDFCBANK,1597.6,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,HDFC Bank,744.2936401367188,1.1715534165030794,1.1715550667634744,1.6502603950030448e-06
+2022-02-10,HDFCBANK,1525.1,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,HDFC Bank,713.5923461914062,1.8362713675213582,1.8362762484452233,4.880923865080433e-06
+2023-02-08,HDFCBANK,1654.0,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,HDFC Bank,782.9026489257812,-0.012090436464762266,-0.012090147130305873,2.8933445639367505e-07
+2024-02-08,HDFCBANK,1403.05,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,HDFC Bank,671.734375,-1.8811846568061896,-1.8811680903324413,1.6566473748369503e-05
+2025-02-07,HDFCBANK,1732.75,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,HDFC Bank,840.9122314453125,-0.6365226366946697,-0.6365173963728266,5.240321843125173e-06
+2020-02-06,ICICIBANK,541.6,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,ICICI Bank,519.4495849609375,0.4637358560563909,0.4637380676128622,2.211556471287679e-06
+2021-02-05,ICICIBANK,614.15,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,ICICI Bank,589.0324096679688,-2.252108865191782,-2.2521084903878275,3.748039545392601e-07
+2022-02-10,ICICIBANK,805.5,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,ICICI Bank,774.818603515625,0.33632286995515237,0.3363242522412824,1.3822861300027967e-06
+2023-02-08,ICICIBANK,859.1,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,ICICI Bank,831.3359985351562,0.7446496628554788,0.7446412090473142,-8.453808164610166e-06
+2024-02-08,ICICIBANK,989.3,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,ICICI Bank,965.2083740234376,-3.2138140194687637,-3.2138158067876565,-1.7873188928874129e-06
+2025-02-07,ICICIBANK,1256.9,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,ICICI Bank,1236.8487548828125,-1.2181703866708582,-1.2181572891040382,1.3097566819997297e-05
+2020-02-06,PNB,58.65,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,Punjab National Bank,52.88089370727539,3.075571177504388,3.075572196798193,1.0192938049158329e-06
+2021-02-05,PNB,40.15,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,Punjab National Bank,36.200645446777344,-0.8641975308641969,-0.8642040309603249,-6.500096128014832e-06
+2022-02-10,PNB,40.8,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,Punjab National Bank,36.78670883178711,-1.9230769230769384,-1.9230612763793564,1.564669758202797e-05
+2023-02-08,PNB,51.6,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,Punjab National Bank,47.54722595214844,0.5847953216374435,0.5847921125613054,-3.2090761381553534e-06
+2024-02-08,PNB,124.3,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,Punjab National Bank,116.01586151123048,0.32284100080710587,0.32284356202370024,2.5612165943655896e-06
+2025-02-07,PNB,99.27,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,Punjab National Bank,93.74842834472656,-0.4512635379061436,-0.4512740595311038,-1.0521624960180276e-05
+2020-02-06,SBIN,321.95,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_06022020.csv,State Bank of India,291.8087158203125,3.5209003215433965,3.520894910136896,-5.411406500677174e-06
+2021-02-05,SBIN,393.1,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05022021.csv,State Bank of India,356.297607421875,10.701210926499582,10.701214074629718,3.148130135244287e-06
+2022-02-10,SBIN,540.55,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_10022022.csv,State Bank of India,494.4665832519531,0.9901914992993754,0.9901946020822061,3.1027828306662286e-06
+2023-02-08,SBIN,549.75,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022023.csv,State Bank of India,510.7302856445313,0.48437214403216355,0.48437286287106307,7.188388995160722e-07
+2024-02-08,SBIN,699.55,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08022024.csv,State Bank of India,662.5271606445312,3.5986671603109865,3.5986811332129998,1.3972902013215105e-05
+2025-02-07,SBIN,737.2,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07022025.csv,State Bank of India,709.8928833007812,-2.000664672648711,-2.0006605815645506,4.091084160329217e-06

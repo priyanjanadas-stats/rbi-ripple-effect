@@ -36,7 +36,12 @@ The statistical lab presents full-sample inference independently of exploratory 
 Place the original Yahoo Finance adjusted closing price input beside `analyze.py` as `prices.csv`, then run `python analyze.py`. Raw prices are excluded from the public package; check redistribution terms for derived data too. The supplied input is needed for exact reproduction.
 
 ## Limitations and research status
-Working undergraduate study, not peer-reviewed. Independent exchange-price validation remains outstanding. Dividend-adjusted bank prices are compared against a price-only benchmark. Policy surprises, concurrent news and event dependence may affect inference. Selected banks and dates do not establish sector-wide or causal conclusions. AI-assisted coding and analysis; author review required.
+Working undergraduate study, not peer-reviewed. The primary analysis compares dividend-adjusted bank prices against a price-only benchmark; an official total-return benchmark sensitivity check and sample-based NSE return validation are documented below. Policy surprises, concurrent news and event dependence may affect inference. Selected banks and dates do not establish sector-wide or causal conclusions. AI-assisted coding and analysis; author review required.
+
+## Independent validation and benchmark robustness
+Independent NSE validation compared 36 daily returns derived from 72 official closing prices across six February announcement-date pairs (2020–2025). All matched within 0.000023 percentage points. This is sample-based validation, not a full historical audit. An official Nifty 50 Total Returns Index sensitivity analysis used 1,523 index records aligned to the original stock trading calendar. The three-day mean was 0.205 percentage points (95% CI −0.274 to 0.685; p = 0.391), ownership difference p = 0.819, and repo-change correlation r = 0.175 (p = 0.300). All nine tests across three windows remained insignificant at 5% under either benchmark.
+
+See `price_comparison.csv` and `benchmark_comparison.csv` for numerical audit results (review redistribution terms before publishing). Official sources: [NSE reports](https://www.nseindia.com/all-reports) and [Nifty historical data](https://www.niftyindices.com/reports/historical-data). The live dashboard retains the original price-index specification.
 
 ## Selected references
 - Prabu, A. E., Bhattacharyya, I., & Ray, P. (2016). Is the stock market impervious to monetary policy announcements: Evidence from emerging India. International Review of Economics & Finance, 46, 166–179. doi:10.1016/j.iref.2016.09.007.
